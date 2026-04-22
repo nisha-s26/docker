@@ -87,3 +87,79 @@ docker run -p 3000:3000 -e PORT=3000 <docker_username>/<docker_image>:latest
 ```
 
 Use port mapping and pass environment variables if your application needs them.
+
+
+
+
+
+## Docker Compose commands
+
+Use these commands from the project root where `docker-compose.yml` exists.
+
+### Start services
+
+```bash
+docker compose up
+```
+
+Run in detached mode:
+
+```bash
+docker compose up -d
+```
+
+### Build and start services
+
+```bash
+docker compose up --build
+```
+
+### View running services
+
+```bash
+docker compose ps
+```
+
+### View logs
+
+All services:
+
+```bash
+docker compose logs -f
+```
+
+Specific service:
+
+```bash
+docker compose logs -f <service_name>
+```
+
+### Stop services
+
+```bash
+docker compose stop
+```
+
+### Stop and remove containers/networks
+
+```bash
+docker compose down
+```
+
+Also remove named and anonymous volumes:
+
+```bash
+docker compose down -v
+```
+
+### Restart services
+
+```bash
+docker compose restart
+```
+
+Restart a specific service:
+
+```bash
+docker compose restart <service_name>
+```
